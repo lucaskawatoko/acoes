@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Build
+build/
+dist/
+
+# Dados locais e segredos
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+dados/
+.env
+
+# Editores / sistema
+.idea/
+.vscode/
+.DS_Store
